@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "master-seo",
+  "owner": { "name": "PictureToLink", "url": "https://picturetolink.com" },
+  "metadata": { "description": "Master SEO: 15 SEO skills and 7 specialist agents for Claude Code and every Agent Skills tool." },
+  "plugins": [
+    {
+      "name": "master-seo",
+      "source": "./",
+      "description": "15 SEO skills and 7 specialist agents: technical audits, keywords, content, links, AI search, local, e-commerce, SaaS, international, YouTube, structured data, measurement and strategy.",
+      "author": { "name": "PictureToLink", "url": "https://picturetolink.com" },
+      "category": "marketing",
+      "homepage": "https://subhanrentalservices.github.io/master-seo/"
+    }
+  ]
+}

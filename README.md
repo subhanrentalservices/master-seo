@@ -17,6 +17,10 @@
   <a href="LICENSE">MIT licence</a>
 </p>
 
+<p align="center">
+  Made by <a href="https://subhanrentalservices.com/">Subhan Rental Services</a>, a car rental business in Melbourne. We use these skills on our own website.
+</p>
+
 ---
 
 Master SEO turns Claude, ChatGPT, Codex, Cursor, Gemini, Copilot and other AI tools into a working SEO. Ask in plain words ("why is this page not indexed?", "find keywords for my bakery", "write a post on X") and the assistant follows a tested procedure: it checks the data, decides, makes the change, verifies it live and tells you what to measure.

@@ -178,7 +178,7 @@ Follow `references/digital-pr.md`: owned press page first; inbound press request
 - [ ] Page still contains what the pitch refers to; returns 200
 - [ ] Never linked to us before (new referring domain)
 - [ ] Contact is the person who can edit the page; address verified
-- [ ] No payment or product-for-link involved; a link swap or badge-for-link only with the owner's explicit yes (see Launch directories and swaps below)
+- [ ] No payment or product-for-link involved; a link swap only with the owner's explicit yes (see Launch directories and swaps below); no badge given for a link
 
 ### Outreach email
 - [ ] Real reason to contact stated in line one; specific, honest subject
@@ -210,9 +210,7 @@ Follow `references/digital-pr.md`: owned press page first; inbound press request
 ### Launch directories and swaps (2026-11-23)
 - Check the link yourself before submitting: open two or three product pages on the directory, find the product's own "Visit" link (it usually carries `?ref=<directory>` or `utm_source`) and read its `rel`. Directories' own "dofollow" claims and listicles are often wrong or paywalled.
 - A listing counts only when the link is followed **and** the page it sits on can be indexed: read `rel` on the product's own link, then the robots meta and the `X-Robots-Tag` header. Many listing pages are noindex until launch day, so check that day and a month later.
-- Choose the target page before submitting, because some directories lock the website address. A badge on every page is a site-wide followed link given in return: keep badges off, or on one page. Links that were paid for should carry `rel="sponsored"` or nofollow (Google's spam policies).
-- Verified dofollow on product pages on 2026-11-23: Fazier, Uneed (keeps the link only with enough upvotes, per reports), LaunchIgniter, makers.page, StartupBase (mostly), LaunchVault, LaunchScaler (followed link from launch day once its badge is on the site; free launch needs the badge within 3 days). Mixed: DiscoverLaunches. Nofollow: DevHunt, Product Hunt, TinyLaunch, AlternativeTo. JavaScript-rendered, check in a browser: BetaList, Peerlist, Shipstry, LetsLaunch.
-- A badge-for-link listing is a reciprocal link: fine in small numbers when the owner agrees. Put the badge in the footer as a lazy image with no script.
+- Choose the target page before submitting, because some directories lock the website address. Don't put a badge on your site to get the link: in our test two listings turned nofollow and noindex once the badge came off. Links that were paid for should carry `rel="sponsored"` or nofollow (Google's spam policies).
 - Link swaps (owner allowed 2026-11-23 after hearing that Google lists excessive link exchanges as a link scheme): only a few, only on-topic sites, only pages whose outbound links are already dofollow, and our side goes into a post where their page helps the reader. Never a partner or links page. Reject programmatic tool farms and sites whose outbound links are mostly nofollow/sponsored.
 
 ### Statistics pages that earn citations (2026-10-31)

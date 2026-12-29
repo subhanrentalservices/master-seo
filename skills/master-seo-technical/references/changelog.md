@@ -2,9 +2,9 @@
 
 ## 2026-11-23: trust and readiness checklist, performance lessons
 
-A LaunchScaler readiness scan of picturetolink.com found 19 items this skill and the SEO Auditor missed (mail DNS, DNSSEC, CAA, privacy reply time, accessibility statement, consent defaults, cookie banner over controls, render-blocking CSS, TTFB, caching) plus a Cloudflare Browser Integrity Check blocking marketplace image fetchers. Added a Trust and readiness checklist and four performance lessons to section 5; the SEO Auditor gained matching trust checks (trust-checks.mjs).
+A LaunchScaler readiness scan of one site found 19 items this skill and the SEO Auditor missed (mail DNS, DNSSEC, CAA, privacy reply time, accessibility statement, consent defaults, cookie banner over controls, render-blocking CSS, TTFB, caching) plus a Cloudflare Browser Integrity Check blocking marketplace image fetchers. Added a Trust and readiness checklist and four performance lessons to section 5; the SEO Auditor gained matching trust checks (trust-checks.mjs).
 
-## 2026-10-26: expert upgrade (REQ-044)
+## 2026-10-26: expert upgrade
 
 Inputs: Google Search Central documentation fetched 2026-10-26 (about 35 pages read for this skill, summarised in `google.md`), Google Search Central video notes batches 1-7, gap analyses against claude-seo v2.2.5 and marketing-skills v2.11.17 (technical file and both `_new-topics.md`), the previous skill (57 techniques from 545 Brian Dean/Ahrefs videos).
 
@@ -69,9 +69,9 @@ Inputs: the technical digests of Google Search Central video notes batches 8-32 
 ### Verified or labelled
 Confirmed in the docs copy: Google-Extended doesn't affect Search; URL Inspection indexed view vs live test on redirects. Confirmed only by Google videos (site-move page still stale): crawl-rate limiter removed 8 Jan 2024. Not in the docs copy, kept as labelled claims: sitemap ping retirement, mobile-inaccessible sites dropped since July 2024, syndication canonical advice, Change of Address 180 days, Googlebot and HTTP/3.
 
-## 2026-11-04: third-party crawler report triage (SS, REQ-092)
+## 2026-11-04: third-party crawler report triage
 - master-seo SKILL.md section 6: rule for third-party crawler reports with the usual false positives (follow links, hyphens/.html, query-stripped broken links, alt="" in aria-hidden, character-count titles, twitter:site) and the real ones.
 - SEO Auditor: new notice "Open Graph tags incomplete" (og:description, og:type, og:url, og:site_name or twitter:card missing when og:title and og:image exist; twitter:site and twitter:title/description/image not required). Public commit 2b74eca.
 
-## 2026-11-11: owner videos (REQ-127)
+## 2026-11-11: owner videos
 - Owner videos 2026-11-11 ("How to Never Fail in SEO" youtu.be/kKPez3ASelk; "Instant Google Ranking Process" youtu.be/AKGWhzYtSng): claims and verdicts added (references/claims.md). New SEO Auditor command `keyword-fit` (keyword placement per page and the untapped-keyword SERP test; crawler keeps the opening paragraph and image alts).

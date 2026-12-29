@@ -1,6 +1,6 @@
 # Changelog: master-seo-measurement
 
-## 2026-10-26 upgrade (REQ-044): currency audit against Google's documentation + gap fill
+## 2026-10-26 upgrade: currency audit against Google's documentation + gap fill
 
 Inputs: Google Search documentation fetched 2026-10-26 (Performance report, URL Inspection, Page indexing and Core Web Vitals help; debugging-search-traffic-drops; core and spam updates; Search Status Dashboard ranking history; AI features; AI optimization guide; Generative AI performance report and web multimodal blog posts; page experience; ranking systems guide; docs changelog), Google Search Central video notes (batches 1-7), gap analyses vs claude-seo (MIT, agricidaniel) and marketing-skills (MIT, Corey Haines) including their `_new-topics.md` (Google APIs, drift monitoring, analytics/attribution, loops), and the SEO Auditor change-log module.
 
@@ -64,7 +64,7 @@ Inputs: the measurement digests sorted from Google Search Central video notes ba
 - `SKILL.md`: Step 1 access hygiene and GA4 link; Step 3 email and noise rules; Step 4 items 9-11 (missing pages, quadrant, sections and features) and CTR/position nuances; Step 6 incident-and-shape first step, market and all-channel checks; Step 7 Page indexing focus, validation timing, small-site `site:` rule, Crawl Stats, spot checks, real-user Web Vitals, correctness probes; Step 9 Links report caveat; Step 12 Search Console vs GA4, Looker Studio, reporting discipline, qualitative research; site types (local, e-commerce, publisher); checklists; Avoid; honesty; references.
 - `google.md` section 9 (video statements); `claims.md` (Google video figures, conflict table, unverified note-taker comments); `analytics.md` sections 9-10 (Search Console vs GA4 gap checklist, Web Vitals events); `google-apis.md` (bulk-export reading, no Page indexing API, Site Verification API, GA4 BigQuery link, Looker templates); `templates.md` (6 filters, triage step 0, report items 6 and 12); `loops.md` (5 loops).
 
-## 2026-11-04: owner reel batch 39, marketing terms (REQ-094)
+## 2026-11-04: owner reel batch 39, marketing terms
 - New references/marketing-terms.md: the ten terms with Google's definitions, where each is measured and when it applies; procedure for reading all channels, spotting unlinked Google Ads, CTR, share of voice and CAC.
 - SKILL.md Step 12: read every channel before judging; paid-only terms NOT MEASURED until Ads is linked and spend is shared.
 - claims.md: batch 39 verdict.

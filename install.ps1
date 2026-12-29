@@ -22,7 +22,7 @@ try {
       if (Test-Path $dest) { Remove-Item -Recurse -Force $dest }
       Copy-Item -Recurse -Path $dir.FullName -Destination $dest
     }
-    Write-Host "  15 skills  -> $target"
+    Write-Host "  19 skills  -> $target"
   }
 
   $agents = Join-Path $HOME '.claude\agents'

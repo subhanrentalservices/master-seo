@@ -1,18 +1,18 @@
 # Changelog: master-seo-content
 
-## 2026-11-19: Search intent gap (REQ-150, two owner reels)
+## 2026-11-19: Search intent gap (two owner reels)
 
 - Step 11 point 4: intent first, title last (search, read the top 3 + AI Overview + PAA, add what's missing, then the title); navigational searches for another brand's site or phone number are not winnable.
 - Step 11 point 5: re-search the query and compare today's results with when the page was written (intent moved = page moves); page 2 lifts most often, page 5 rarely by an update alone; link from pages Google already shows; check for a live page that already targets the sub-question before adding a section.
 - Bridge (master-seo/scripts/seo-auditor.mjs): new `intent-gap <id>`. SEO Auditor: GET /api/projects/:id/intent-gap (commit public 451b1d3), decay CTR advice reordered, stemmer fix (take/takes). claims.md: verdicts for both reels.
 
-## 2026-11-10: AI-style and depth measures (picturetolink.com blog rewrite)
+## 2026-11-10: AI-style and depth measures
 
 - New `scripts/ai-style-check.mjs` (no dependencies; Markdown, HTML or URL): a style score for the habits of an unedited AI draft and a heuristic depth score. Same measures as the SEO Auditor checks `ai_style` and `thin_thinking` (seo-auditor commit 86d4242).
 - Step 12b gains points 7-9: measure structure and depth; the editor standard v2; don't let writers game the checker.
-- Evidence: 26 live posts on picturetolink.com. Originals 75.6 style; a banned-words rewrite 75.8; editor-standard rewrites 100. Depth 75+ on 4, 6 and 16 of 26.
+- Evidence: 26 live posts on one site. Originals 75.6 style; a banned-words rewrite 75.8; editor-standard rewrites 100. Depth 75+ on 4, 6 and 16 of 26.
 
-## 2026-10-26: expert-level upgrade (REQ-044)
+## 2026-10-26: expert-level upgrade
 
 Inputs: Google Search Central documentation (91 pages fetched 2026-10-26), Google Search Central video notes (batches 01-07), gap analyses against claude-seo v2.2.5 and marketing-skills v2.11.17, the SEO Auditor bridge. Google's documentation was the referee.
 
@@ -78,7 +78,7 @@ Inputs: Google Search Central documentation (91 pages fetched 2026-10-26), Googl
 - claude-seo nlp_analyze.py (Google Cloud NL entities) not added: needs billing, and claude-seo itself notes the scores aren't Google ranking or E-E-A-T signals; optional helper only.
 - Image SERP research (DataForSEO) and agent-readiness checks belong to `claude-seo:seo-images` and `master-seo-ai-search`.
 
-## 2026-10-27: second pass (Google video notes batches 8-32, REQ-044 stage 2)
+## 2026-10-27: second pass (Google video notes batches 8-32)
 
 Inputs: the content digests of Google Search Central video notes batches 8-33 (parts A-E, including the Whisper-transcribed set), checked against the fetched Google documentation (`googledocs`, 2026-10-26). Google's documentation won every conflict; newer Google statements won over older ones.
 
@@ -110,14 +110,14 @@ Inputs: the content digests of Google Search Central video notes batches 8-33 (p
 
 ### Not placed
 - Delight content (Google Doodles, 2024): not ranking advice. Inclusive-language separators kept to one line. Web Stories build steps not kept (dated).
-- 2026-11-01 (REQ-075, owner Instagram carousel heytony.agency "Google just updated its AI content rules", 10 slides): added the interview-first drafting step and the "send it to your best client" publish test to Step 1; scaled-content and fact-check points were already covered (google.md, avoid.md L-scaled, K1).
+- 2026-11-01 (owner Instagram carousel heytony.agency "Google just updated its AI content rules", 10 slides): added the interview-first drafting step and the "send it to your best client" publish test to Step 1; scaled-content and fact-check points were already covered (google.md, avoid.md L-scaled, K1).
 
-## 2026-11-04: owner videos, batches 37-38 (REQ-086, REQ-090)
+## 2026-11-04: owner videos, batches 37-38
 - SKILL.md Step 5: answer-first checked per question heading, with the SEO Auditor notice; "100-150 words" marked as a creator's figure.
 - SKILL.md "Your page vs the page that ranks first": bridge `compare`; no content gap → authority problem; question search on the wrong page → short answer + link; Reddit/forum questions as topic source.
 - claims.md: five claims from the two batches with verdicts against Google's "AI features and your website" and helpful-content docs.
 
-## 2026-11-11: owner videos (REQ-127)
+## 2026-11-11: owner videos
 - Owner videos 2026-11-11 ("How to Never Fail in SEO" youtu.be/kKPez3ASelk; "Instant Google Ranking Process" youtu.be/AKGWhzYtSng): claims and verdicts added (references/claims.md). New SEO Auditor command `keyword-fit` (keyword placement per page and the untapped-keyword SERP test; crawler keeps the opening paragraph and image alts).
 
 ## 2026-11-18: November core update reel (owner video)

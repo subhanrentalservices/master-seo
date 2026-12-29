@@ -92,5 +92,5 @@ SKILL.md: Step 0 (basics first; segment classes, voice, position caution), Step 
 
 Other files: google.md gained a second-pass video block; claims.md gained the image-filename conflict row, three Google video figures and a video source for the ~15% new-queries figure.
 
-## 2026-11-11: owner videos (REQ-127)
+## 2026-11-11: owner videos
 - Owner videos 2026-11-11 ("How to Never Fail in SEO" youtu.be/kKPez3ASelk; "Instant Google Ranking Process" youtu.be/AKGWhzYtSng): claims and verdicts added (references/claims.md). New SEO Auditor command `keyword-fit` (keyword placement per page and the untapped-keyword SERP test; crawler keeps the opening paragraph and image alts).

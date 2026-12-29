@@ -1,6 +1,6 @@
 # Changelog: master-seo-local
 
-## 2026-10-26 upgrade (REQ-044): Google-checked, GBP procedure built
+## 2026-10-26 upgrade: Google-checked, GBP procedure built
 
 Inputs: Google documentation fetched 2026-10-26 (Business Profile guidelines, policies overview, categories, service areas, local ranking, review tips; Maps contribution policy pages; LocalBusiness and review-snippet structured data; spam policies; AI optimization guide; docs changelog; ranking updates dashboard), Google Search Central video notes (batches 1-7), claude-seo gap file and _new-topics, marketing-skills gap file and _new-topics.
 

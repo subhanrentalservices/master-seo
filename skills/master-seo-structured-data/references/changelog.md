@@ -1,6 +1,6 @@
 # Changelog: master-seo-structured-data
 
-## 2026-10-26: skill created (REQ-044 upgrade)
+## 2026-10-26: skill created)
 
 New skill. Inputs: Google Search Central documentation fetched 2026-10-26 (intro, general guidelines, search gallery, Article, Breadcrumb, Organization, Local business, Review snippet, Product intro, Product snippet, Merchant listing, Event, Video, Profile page, Discussion forum, Q&A, site names, images, publication dates, mobile-first, JavaScript SEO, crawler limits, URL Inspection, video SEO, AI features and AI optimization guide, documentation changelog, HowTo/FAQ 2023 and simplification 2025 blog posts); Google Search Central video notes (batches 01-08); structured-data points scattered in the 11 existing master-seo skills; claude-seo `_new-topics.md` section 2 and the structured-data parts of its ecommerce, local, saas, youtube, technical, content and ai-search gap files; marketing-skills `_new-topics.md` section 1 and its local, ecommerce, technical, saas and ai-search gap files.
 

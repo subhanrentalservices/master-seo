@@ -70,10 +70,12 @@ Order matters: access > indexability > consolidation > rendering > discovery > p
 5. Rendering traps from Google's videos: content shown only after a consent banner is accepted (never clicked), permission prompts denied, loading overlays hiding content, widgets rewriting `<title>`, `100vh` heroes, CSS `content` text, web-worker content, API failures blanking the page; every SPA route loads on its own with 200; old fingerprinted assets kept until logs show Googlebot stopped requesting them (U3-U10). Debug with the U12 workflow.
 6. Semantic HTML helps understanding, not ranking: real headings, lists, tables; multiple H1s are fine; don't chase validator perfection except where markup breaks parsing (G2).
 
+- **Loading placeholders (skeletons).** Put them in the page that is being left (a script that draws grey blocks after about 200 ms and removes them on arrival), not in a route-level loader. In Next.js a `loading.tsx` or a Suspense boundary around a public page streams the content late, which delays LCP and answers a missing page with 200 instead of 404. Private admin areas can use it. (2026-12-29)
+
 ### Step 6. Sitemaps
 1. Decide need (L1); find all sitemaps (robots.txt lines + common paths) (L8).
 2. Every listed URL: 200, indexable, self-canonical, preferred host; nothing redirected, noindexed, parameterised or orphaned; limits 50,000 URLs / 50 MB; accurate `lastmod` only (priority/changefreq ignored) (L2-L3).
-3. Submit in GSC and Bing; IndexNow for Bing-family engines after changes (L4). Per-template sitemaps on larger sites; a small key-pages sitemap to speed validation (L5).
+3. Submit in GSC and Bing; IndexNow for Bing-family engines after changes (L4). Send it by itself on every deploy: keep a hash of each sitemap entry and ping only the URLs that changed, and record a page as sent only after a 200 or 202 (2026-12-29). Per-template sitemaps on larger sites; a small key-pages sitemap to speed validation (L5).
 4. Detail and fixes: `references/sitemaps.md`.
 
 ### Step 7. Architecture and internal links
@@ -96,6 +98,8 @@ Order matters: access > indexability > consolidation > rendering > discovery > p
 4. HTTPS: valid cert (also on asset/CDN hosts), no mixed content, no internal http links, no old TLS; HSTS after a few months of stable HTTPS; security headers as hygiene, not ranking (D1, P5, V6). Chrome makes HTTPS the default by Oct 2026, so every URL and redirect chain must end on HTTPS.
 5. Security hygiene: CMS, plugins and themes updated (outdated versions are the main hacking route); unused plugins removed (V8).
 6. Usability heuristics: viewport meta, no horizontal scroll, readable base font, adequate tap targets (P7).
+7. **Look at a first visit on a phone (2026-12-23).** At about 412×823 with no stored choices, check: sideways scroll, a cookie bar over the first button, the tool below the first screen, low contrast, very small tap targets, several buttons with the same name, and consent boxes that start ticked. Check text over pictures and dialogs by eye, in every theme.
+8. **Values people type stay out of the URL.** A calculator or form that writes each value into the query string sends it to the server, to analytics (`page_location`) and to other sites in the Referer, and makes endless URL variants. Keep state in the component; build a share link only when asked, in the `#fragment`; keep old `?a=b` links working with a clean canonical. Then make the privacy text say exactly what happens.
 
 ### Step 10. Core Web Vitals and images
 1. Field data first: GSC CWV report (URL groups, worst metric decides) and PSI/CrUX (28 days, p75, mobile first). Bands: LCP 2.5/4 s, INP 200/500 ms, CLS 0.1/0.25 (F2).
@@ -103,6 +107,7 @@ Order matters: access > indexability > consolidation > rendering > discovery > p
 3. LCP: find the element; split into subparts (TTFB, load delay, load duration, render delay); `fetchpriority="high"` or preload, never lazy; compress/resize; defer non-critical JS/CSS; page caching/CDN for TTFB (F3, F9). Read the HTML response headers: `cf-cache-status: DYNAMIC`/`MISS` plus `server-timing: cfOrigin;dur=` (or curl time_starttransfer minus time_appconnect) is the origin wait. Edge-caching HTML pays off only where a POP sees repeat traffic, so a low-traffic local site gains more from server page caching. The same Vary value twice means two layers set it, so keep it in one place (Auditor checks html_slow_origin, vary_duplicate).
 4. CLS: width/height or aspect-ratio on all media; reserved space for embeds, ads, banners, late content; font strategy (F4).
 5. INP: break long tasks (< 50 ms), cut/defer third-party JS, workers; TBT as lab proxy (F5).
+   - Lab and field can disagree. On one site (Dec 2026) every lab tap was under 140 ms at 4x CPU while the home page's field p75 stayed near 1.9 s. Send your own coarse events that split input delay, processing and presentation with the page kind and a first-tap flag, then fix the part that is slow. Usual causes to test: work started by the first tap (deferred tags, a cookie dialog opening), `backdrop-filter` repaints, and image work on the main thread. If the cause isn't proven, say so and re-read the field data 28 days after release.
 6. Images: `img src` (not CSS backgrounds), src fallback for srcset/picture, AVIF/WebP, responsive sizes, lazy below the fold only, stable URLs, preferred image via og:image/primaryImageOfPage, favicon in a listed format (M1-M11; `references/images.md`).
 7. Retest after each change (lab immediately, field after 28 days); add real-user measurement for faster feedback (F11). The Lighthouse score isn't used by Google; a URL needs about a month of traffic to appear in CrUX; test on the low-end phones analytics shows; put performance checks in the release process (Y1-Y3).
 
@@ -120,12 +125,15 @@ Order matters: access > indexability > consolidation > rendering > discovery > p
 ### Step 13. Change, verify, log, measure
 1. Fix in priority order (Section 3). One change type at a time on a page so effects can be read.
 2. Verify each fix: `curl` headers/status, parsed head, URL Inspection live test, Rich Results Test where relevant, Lighthouse for performance.
+   - Run every check again **after the last edit**, not before it. One change made to satisfy one check (less repetition of a phrase) quietly broke another (the phrase had to appear), and a release went out with it (Dec 2026).
+   - Live means the new text is in the live HTML: search the page for a string only the new version has, and look at `cf-cache-status` and `age`. A green build or a push isn't proof.
 3. GSC: Validate fix on the issue (once; wait up to ~2 weeks); Request indexing only for a few important pages (B6, R3).
 4. Third-party audit reports (browser extensions, AI audit tools): verify every claim on the live site before acting. "No schema" often means the tool read microdata only, so grep the raw HTML for `application/ld+json`. An empty server-side trace usually means a CDN/WAF challenge, not an outage.
 5. Log every change: `node <skills>/master-seo/scripts/seo-auditor.mjs log <id> <yyyy-mm-dd> <technical|redirect|schema|links|new-page|other> "<what changed and why>" <url> [url...]`. Without the Auditor, append date, change, URLs and expected effect to the project's change log.
 6. Measure against the Step 0 baseline after 2+ weeks (canonical/validation windows) and 4+ weeks for traffic; check the Search Status Dashboard for core/spam updates in the window before attributing changes (O3, O4). Auditor: `trends <id>`, `lost <id>`, `changes <id>`.
 
 ### Step 14. After every deploy, and weekly
+- "The site won't open" while curl and the server are fine: test in real Chrome on the visitor's own network, 8+ fresh loads, and read the protocol (`performance.getEntriesByType('navigation')[0].nextHopProtocol`). Some providers reset Encrypted ClientHello (look for `ech=` in the DNS HTTPS record) or drop HTTP/3 (UDP 443). Compare normal Chrome with `--disable-features=UseDnsHttpsSvcb` (no ECH) and `--disable-quic` (no HTTP/3) to see which one it is. Test another Cloudflare site as a control. On Cloudflare Free there is no ECH switch in the dashboard: `PATCH /zones/{id}/settings/ech` with `{"value":"off"}` works (25 Dec 2026). Ask the owner first: without ECH the provider can read the site's name. Don't switch HTTP/3 off for every visitor because one network drops it. Fix the one PC or network instead.
 1. Run the drift rules (`references/drift-monitoring.md`): noindex added, status change, canonical change/removal, tags pushed out of head, robots.txt change, title/H1 removed, JSON-LD removed or changed, HTML > 2 MB, CWV regression, sitemap breakage, new history-manipulating scripts.
 2. Weekly: GSC Page indexing, Crawl stats, Manual actions, Security issues, CWV; crawl or `audit <id> --wait`; robots.txt diff; report new / persisting / fixed.
 3. Critical findings go to the developer/owner immediately with URL, before, after, deploy time and the fix.
@@ -199,7 +207,7 @@ Priority: Critical (blocks crawling/indexing of important pages or risks a manua
 - [ ] CDN bot protection doesn't refuse image fetches from plain server clients (marketplace importers, link previews): test an image with a `Java/1.8.0` user agent; on Cloudflare turn Browser Integrity Check off for image paths and read Security Events for blocks
 - [ ] `<meta name="color-scheme">` matches the design, and a print stylesheet keeps content readable
 
-**Performance lessons (2026-11-23, picturetolink: mobile Lighthouse 78 to 94)**
+**Performance lessons (2026-11-23, one site: mobile Lighthouse 78 to 94)**
 - [ ] If the LCP element is text, look at render delay: a render-blocking stylesheet is usually it. On Next.js with Tailwind, `experimental.inlineCss` removed it (FCP 3.3 s to 1.5 s)
 - [ ] Measure TTFB without a query string: a cache-busting `?v=` skips the CDN cache and shows the origin time. Turn on the CDN's tiered cache so edge misses don't all reach the origin
 - [ ] "Unused JavaScript" inside the framework chunk (React/Next runtime) can't be removed; check which chunk before promising a fix

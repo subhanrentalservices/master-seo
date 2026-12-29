@@ -20,7 +20,7 @@ for target in "$HOME/.claude/skills" "$HOME/.agents/skills"; do
     rm -rf "${target:?}/$name"
     cp -R "$dir" "$target/$name"
   done
-  echo "  15 skills  -> $target"
+  echo "  19 skills  -> $target"
 done
 
 mkdir -p "$HOME/.claude/agents"

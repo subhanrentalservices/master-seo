@@ -1,7 +1,7 @@
 {
   "name": "master-seo",
-  "version": "1.0.0",
-  "description": "15 SEO skills and 7 specialist agents that turn an AI assistant into a working SEO: technical audits, keyword research, content, links, AI search, local, e-commerce, SaaS, international, YouTube, structured data, measurement and strategy. Checked against Google's documentation.",
+  "version": "1.1.0",
+  "description": "19 SEO skills and 7 specialist agents that turn an AI assistant into a working SEO: technical audits, keyword research, content, links, AI search, local, e-commerce, SaaS, international, YouTube, structured data, measurement and strategy. Checked against Google's documentation.",
   "author": { "name": "PictureToLink", "url": "https://picturetolink.com" },
   "license": "MIT",
   "homepage": "https://subhanrentalservices.github.io/master-seo/",

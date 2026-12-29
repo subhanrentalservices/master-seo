@@ -242,7 +242,7 @@ Use these as internal rules of thumb only; say whose they are. None is a Google 
 | Doorway pages: near-identical page per city or keyword with no unique local information | Matches the doorway policy word for word. Auditor `near_duplicate` and `similar <project>`. |
 | Core update rolls out globally over up to 2 weeks; don't make panic changes; analyse Search Console after it completes | Matches the core-updates doc (wait until complete, then compare a week before vs a week after). |
 
-## 2026-11-19: two owner reels, REQ-150 (frames at 1 fps viewed 0:00-1:04 and 0:00-1:05; Hindi/English audio transcribed in 8 s overlapping windows and matched to the frames)
+## 2026-11-19: two owner reels (frames at 1 fps viewed 0:00-1:04 and 0:00-1:05; Hindi/English audio transcribed in 8 s overlapping windows and matched to the frames)
 Reel 1, "Search Intent Gap Optimization" (Mayank Sahu, Df33BSLRlEO, 64.9 s). Reel 2, "update old pages" (Ghulam Ali, Df11Mudzgx4, 66.3 s).
 | Claim | Verdict against Google's docs |
 |---|---|

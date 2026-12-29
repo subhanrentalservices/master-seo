@@ -4,7 +4,7 @@ Merged and de-duplicated from the four sorted topic files (batches 01-33) distil
 
 Batches 17-24 (Ahrefs 2018-2022) contain no generative-search material; their only contributions are T38 and T39.
 
-**Upgrade 2026-10-26 (REQ-044):** every item was checked against Google's Search documentation, fetched 2026-10-26 (see `google.md`). Google wins on conflict. Items marked **[Corrected 2026-10]** were rewritten to match Google or newer evidence. T43-T68 and A15-A23 are new, from Google docs and Search Central videos (Google), claude-seo (MIT, agricidaniel) and marketing-skills (MIT, Corey Haines), written in our own words. Video ids without a label are Ahrefs/Backlinko.
+**Upgrade 2026-10-26:** every item was checked against Google's Search documentation, fetched 2026-10-26 (see `google.md`). Google wins on conflict. Items marked **[Corrected 2026-10]** were rewritten to match Google or newer evidence. T43-T68 and A15-A23 are new, from Google docs and Search Central videos (Google), claude-seo (MIT, agricidaniel) and marketing-skills (MIT, Corey Haines), written in our own words. Video ids without a label are Ahrefs/Backlinko.
 
 Numbering: T1-T68 are current techniques (this file), T69-T79 in `techniques-2.md`; A1-A25 are in `avoid.md` ("Avoid / outdated").
 

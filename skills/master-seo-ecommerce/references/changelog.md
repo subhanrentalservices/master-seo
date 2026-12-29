@@ -1,6 +1,6 @@
 # Changelog: master-seo-ecommerce
 
-## 2026-10-26: expert upgrade (REQ-044)
+## 2026-10-26: expert upgrade
 
 Inputs: Google Search Central documentation fetched 2026-10-26 (merchant listing, product snippet, product intro, review snippet, reviews system, structured data guidelines, spam policies, qualify outbound links, URL structure, crawl budget, duplicates, canonicalization, images, Core Web Vitals, AI optimization guide, AI features, generative AI content, ranking systems guide, core updates, traffic drops, status dashboard, docs changelog); Google Search Central video notes (Alan Kent's Ecommerce Essentials, Martin Splitt, Gary Illyes); gap analyses against claude-seo (MIT, agricidaniel) and marketing-skills (MIT, Corey Haines).
 

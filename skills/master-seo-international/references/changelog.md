@@ -1,6 +1,6 @@
 # Changelog: master-seo-international
 
-## 2026-10-27: first version (REQ-044)
+## 2026-10-27: first version
 New skill. Before this, international and multilingual SEO had no home in master-seo (only scattered hreflang mentions in the technical skill).
 
 Built from:

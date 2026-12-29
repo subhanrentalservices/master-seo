@@ -21,7 +21,7 @@ Inputs: Google Search Central video notes batches 8-32 plus the Whisper-transcri
 4. Creator surfaces: Search Console platform properties beyond YouTube, Search profiles, social content in Discover, with the dated website Follow feature separated (T68).
 5. Short clips and Shorts at crawlable URLs beside long videos, and the own-site-as-home rule (T65, T66).
 
-## 2026-10-26: expert upgrade (REQ-044)
+## 2026-10-26: expert upgrade
 
 Inputs: Google Search documentation fetched 2026-10-26 (Video SEO best practices, Video structured data, URL Inspection help, robots meta tag, mobile-first indexing, AI optimization guide, AI features, spam policies, generative AI content, general structured data guidelines, Core Web Vitals, Performance report help, docs changelog, 2025-2026 blog posts); Google Search Central video notes (batches 1-7); gap analyses against claude-seo v2.2.5 and marketing-skills v2.11.17; the existing T1-T44 from Brian Dean and Ahrefs videos.
 

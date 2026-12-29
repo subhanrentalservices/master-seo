@@ -5,7 +5,7 @@
 <h1 align="center">Master SEO</h1>
 
 <p align="center">
-  15 SEO skills and 7 specialist agents for AI assistants.<br>
+  19 SEO skills and 7 specialist agents for AI assistants.<br>
   Each one is an operating procedure checked against Google's own documentation.
 </p>
 
@@ -29,7 +29,7 @@ It works in any tool that reads the open [Agent Skills](https://agentskills.io) 
 
 ## Install
 
-Pick the line for your tool. Every method installs the same 15 skills.
+Pick the line for your tool. Every method installs the same 19 skills.
 
 | Tool | How |
 |---|---|
@@ -78,6 +78,10 @@ Start with `master-seo` when you are not sure: it diagnoses the problem and hand
 | `master-seo-saas` | Comparison, alternatives and integration pages, free tools and other bottom-of-funnel content for software. |
 | `master-seo-international` | ccTLD, subdomain or subfolder, hreflang, translation and local signals. Includes an hreflang checker. |
 | `master-seo-youtube` | Video SEO: Google video results, key moments, VideoObject markup, watch pages and YouTube growth. |
+| `master-seo-content-value` | Rates pages against Google's spam policies and rater guidelines: valuable, low value or at risk, with a score out of 10. |
+| `master-seo-sxo` | Checks that a page is the right type of result for its searches and that people can finish the task on a phone. |
+| `master-seo-aeo` | Writes answers that can be lifted into featured snippets, People Also Ask and AI answers, and checks the page is eligible. |
+| `master-seo-geo` | Measures how often AI engines name, cite and describe a brand correctly, and what is proven to change it. |
 
 Each skill has a `SKILL.md` (the procedure) and a `references/` folder with the techniques, sources and changelog it was built from.
 

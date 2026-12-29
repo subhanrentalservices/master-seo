@@ -119,3 +119,7 @@ Statements by Google staff in videos. Older figures are dated; none is a forecas
 - Ahrefs says Inspired Taste has 7M sessions/month (10M in Q4) and 25% returning users (J0lLvVYahNY).
 - Ahrefs says the Ryan Trahan challenge raised over $11M and the e-bike brand pledged $600,000+ (rgU7IbrFo8o); Pop Mart reached ~$40B valuation (RXv3zcO76Uo); Groupon fell from $16B+ at IPO to ~$394M (jx8NUpy5R6s).
 - Sam says Jell-O's free recipe book helped reach $1M+ sales by 1906; Superdrug's campaign earned 837 linking sites; the cars.com loan calculator has 570+ linking sites and 100,000+ Google visits a month (4XrtVkhOBfQ).
+
+## Roadmap to 100,000 visitors a month (reel, 25 Dec 2026)
+- Ghulam Ali: at least one year, and not without backlinks. Seven steps: topical map; rewrite existing pages before new ones; 90-day calendar from rivals, tools and Search Console with easy keywords first; 100-200 programmatic pages with unique content and template; 3-5 free tools in a market gap; 20-50 commercial pages (landing, alternative, comparison); weekly work on content and internal links.
+- Verdict: the order fits Google's advice (improve what exists, stay on topic). The page counts are the presenter's; Google publishes none, and its scaled-content policy applies to step 4. A site that already has hundreds of built pages should release them slowly instead of adding more.

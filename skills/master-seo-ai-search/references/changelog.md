@@ -1,6 +1,6 @@
 # Changelog: master-seo-ai-search
 
-## 2026-10-26: expert-level upgrade (REQ-044)
+## 2026-10-26: expert-level upgrade
 
 Inputs:
 - Google Search documentation fetched 2026-10-26 (AI optimization guide, AI features, robots meta tag, gen-AI content, helpful content, spam policies, crawler overview, business details, traffic-drop debugging, docs changelog, four blog posts);
@@ -81,18 +81,18 @@ New file: `references/techniques-2.md` (techniques.md was at 491 lines).
 
 Audit-tool ideas the bridge already answers: `align <id>` (question searches not answered, a proxy for fan-out sub-questions and conversational queries), `issues <id>` (indexability), `report <id>`. Not answerable yet (SEO Auditor feature ideas): robots.txt report per AI token with invented-directive warnings, nosnippet/data-nosnippet/max-snippet page report, sitemap-at-standard-path and feed-link check, render-only/shadow-DOM content flag, Search Console Generative AI report import, GSC x GA4 key events per landing page, llms.txt content-type check, spec-copy duplication flag.
 
-## 2026-11-04: owner video batch 38 and the SS AI-visibility audit (REQ-085, REQ-090)
+## 2026-11-04: owner video batch 38 and an AI-visibility audit
 - SKILL.md Step 7: per-section answer check with the two new SEO Auditor notices; short labelled sections count as list-like.
 - SKILL.md Step 10: failed checks are NOT MEASURED; compare only prompts run on both runs; small-sample variance; local misses usually trace to the Business Profile and cited directories.
 - claims.md: batch 38 verdict against Google's "AI features and your website".
 
-## 2026-11-05: owner reel batch 40, AI Overview gap (REQ-095)
+## 2026-11-05: owner reel batch 40, AI Overview gap
 - SKILL.md Step 6: AI Overview gap procedure with `aio-gap` (stored AI Overview + every cited page vs your page), checklist rules, directory-only citations mean listings.
 - master-seo SKILL.md bridge table: `aio-gap`.
 - claims.md: batch 40 verdict against Google's "AI features and your website".
 - SEO Auditor (public 77882a8): Competitors → "Your page vs the AI Overview and the pages it cites"; page compare no longer flags LocalBusiness as missing on pages marked up with a LocalBusiness subtype (AutoRepair etc.).
 - Same day, owner: "open all pages showing for your keyword search": `aio-gap` now also reads the top-ranked results (up to 5) and lists People-also-ask questions your page doesn't answer; Google's own pages (Maps, search viewer) and social posts are skipped (public bad7123).
-- Same day, owner: "you are not following his methods" / "open all tabs for every keyword": Step 6 live AI Overview check over the whole target list (26 SS searches), sorting Maps-list vs web-cited answers, reading every cited page fully, verifying official facts on the primary source. SEO Auditor: `aio-gap --brief` (Claude reads the AI answer + every page + yours), full AI Overview text kept (8000 chars), pasted pages keep the stored answer (public: brief 17263f8, fix after).
+- Same day: Step 6 live AI Overview check over the whole target list (26 searches), sorting Maps-list vs web-cited answers, reading every cited page fully, verifying official facts on the primary source. SEO Auditor: `aio-gap --brief` (Claude reads the AI answer + every page + yours), full AI Overview text kept (8000 chars), pasted pages keep the stored answer (public: brief 17263f8, fix after).
 
-## 2026-11-10: owner reel "parasite SEO" (REQ-122)
+## 2026-11-10: owner reel "parasite SEO"
 - Step 8 Tier 3: answer-first LinkedIn/Facebook-page articles with UTM links. New "open data" bullet: one genuine dataset on Zenodo with a DOI, never marketing copies. The full verdicts are in master-seo-links section 5 and claims.md.

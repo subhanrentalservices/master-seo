@@ -3,7 +3,7 @@
 // Style (100 = no AI-draft habits found; rewrite under 85): even sentence lengths, few short sentences, one word
 // opening many sentences, "**Label:** text" bullets, three-item lists, stock phrases, repeated phrasing.
 // Depth (heuristic; under 75 = describes but doesn't advise): recommendations, reasons, numbers with units, limits.
-// It can't prove who wrote a text; read the page too. Calibrated on 26 picturetolink.com posts (Nov 2026): AI drafts
+// It can't prove who wrote a text; read the page too. Calibrated on 26 blog posts (Nov 2026): AI drafts
 // 75.6 style, a surface rewrite 75.8, editor rewrites 100; depth 75+ on 4, 6 and 16 of 26.
 import { readFileSync } from 'node:fs';
 

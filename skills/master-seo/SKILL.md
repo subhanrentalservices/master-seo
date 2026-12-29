@@ -34,7 +34,7 @@ The site owner wants results, not lessons. For every SEO task:
 | `gsc <id>` | refresh Search Console data (free API) |
 | `decay <id>` | pages losing clicks (cause, seasonal) + indexable pages with no impressions |
 | `align <id>` | top search missing from title/H1, unanswered question searches, intent mix, merge candidates |
-| `intent-gap <id>` | search intent gap: pages with good impressions and a low CTR, their low-CTR searches, page 1 / 2 / 3-4 / 5+ band (an update moves page 2, rarely page 5), searches no heading answers, pages Google already shows to link from; the order is content first, title last (REQ-150 reels, 2026-11-19) |
+| `intent-gap <id>` | search intent gap: pages with good impressions and a low CTR, their low-CTR searches, page 1 / 2 / 3-4 / 5+ band (an update moves page 2, rarely page 5), searches no heading answers, pages Google already shows to link from; the order is content first, title last (2026-11-19) |
 | `lost <id>` | 404/redirected URLs that had value, with 301 suggestions |
 | `links <id>` | strongest pages, money pages none of them link to, hub-and-spoke gaps |
 | `trends <id>` | 16-month trend, brand vs non-brand, drops labelled seasonal / Google update / unexplained |
@@ -59,6 +59,10 @@ Add `--json` for raw data. In the app only (paid or interactive, never from the 
 | schema / JSON-LD, rich results, which types still work, validation | `master-seo-structured-data` |
 | several countries or languages, hreflang, ccTLD vs subfolder | `master-seo-international` |
 | AI Overviews, AI Mode, ChatGPT, Perplexity, Gemini, AI crawlers, agent readiness | `master-seo-ai-search` |
+| is this content valuable, low-value or spam in Google's eyes; page ratings on the rater scale; site content score out of 10 (spam policies + rater guidelines 10 Dec 2026) | `master-seo-content-value` |
+| does the page match the search intent and let the searcher finish the task; Needs Met; page-type mismatch; ranks but no clicks | `master-seo-sxo` |
+| answers lifted into featured snippets, PAA, AI Overviews, Copilot, ChatGPT, Perplexity; eligibility and extractable answers | `master-seo-aeo` |
+| brand mentioned, cited and described correctly across AI engines; prompt-set measurement; earned presence | `master-seo-geo` |
 | map pack, Google Business Profile, reviews, citations, NAP, local pages, geo-grid | `master-seo-local` |
 | SaaS / software: product-led content, comparison and alternatives pages, free tools | `master-seo-saas` |
 | online store or affiliate: categories, products, facets, merchant listings, reviews | `master-seo-ecommerce` |
@@ -81,7 +85,7 @@ Several often apply: load the main one first and pull others in as the work reac
 
 Facts and goals → measurement baseline (log it) → technical health → structured data → keyword map → existing pages first (pages at positions 4–20, decaying pages) → internal links → new pages where the map has gaps → earned links and mentions (and Business Profile + listings for local) → AI search → monthly measure and adjust. Fix order: indexing problems, then pages already close to page 1, then new content.
 
-## 5a. Complete site audit: SEO, AEO/GEO, architecture and structure (REQ-063, 2026-10-31)
+## 5a. Complete site audit: SEO, AEO/GEO, architecture and structure (2026-10-31)
 
 Run every layer, record evidence (tool, date, URL) for each finding, and keep "Google says" apart from tool heuristics. Google's AI optimization guide (2026-07-10) frames AEO/GEO as foundational SEO plus non-commodity content, so one audit covers both; AEO/GEO "hacks" (llms.txt, chunking, rewriting for AI, inauthentic mentions, schema for AI) are findings to remove, not to add.
 

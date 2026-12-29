@@ -1,6 +1,6 @@
 # master-seo-saas changelog
 
-## 2026-10-26: upgrade to expert operating procedure (REQ-044)
+## 2026-10-26: upgrade to expert operating procedure
 
 Inputs: Google Search Central documentation (91 pages fetched 2026-10-26), Google Search Central video notes (batches 01-07), gap analyses against claude-seo v2.2.5 (MIT, agricidaniel) and marketing-skills v2.11.17 (MIT, Corey Haines), including the comparison-page, competitor-research, free-tool and lead-magnet topics from both `_new-topics.md` files.
 

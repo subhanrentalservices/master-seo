@@ -73,5 +73,5 @@ Every piece of text goes through this check before it is published, posted, sent
 
 - 2026-11-14: short-sentence advice reversed to match measured human writing; detector-level rewriting
   needs a human draft. ai-style.mjs now flags too many very short sentences instead of too few.
-- 2026-11-12: model detector added (`ai-detect`, `ai-check --detect`): desklib DeBERTa-v3-large fine-tuned on unedited Claude drafts and ChatGPT text vs pre-2022 human articles; held-out test 481 passages, AUC 1.000, no human passage flagged. First scan: all 101 live picturetolink.com pages 87-100% AI-like. Humanizer model tested and not recommended (see Avoid).
-- 2026-11-11: created. SEO Auditor `ai-check` command added (src/ai-check.mjs: phrase tells for any length, plus ai-style for 300+ words; tests in test/ai-check.test.mjs). First use: not-at-fault-claims-victoria.html went from style 70 to 80 to 100 (PASS).
+- 2026-11-12: model detector added (`ai-detect`, `ai-check --detect`): desklib DeBERTa-v3-large fine-tuned on unedited Claude drafts and ChatGPT text vs pre-2022 human articles; held-out test 481 passages, AUC 1.000, no human passage flagged. Humanizer model tested and not recommended (see Avoid).
+- 2026-11-11: created. SEO Auditor `ai-check` command added (src/ai-check.mjs: phrase tells for any length, plus ai-style for 300+ words; tests in test/ai-check.test.mjs).

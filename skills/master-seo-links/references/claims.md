@@ -145,7 +145,7 @@ All are claude-seo's heuristics or its citations of third-party studies; Google 
 - Internal links: 5-10 contextual links per 1,000 words.
 - Directory programme KPIs (DR 20 by day 30, DR 30+ by day 90, 50-70 listings): rejected here as DR-building (techniques I23).
 
-## Instagram reel 2026-11-10: "parasite SEO" in five steps (SS REQ-122)
+## Instagram reel 2026-11-10: "parasite SEO" in five steps
 - Claim: "rank on page one of Google without touching your own website" by posting on sites Google trusts. Verdict: it depends on the method. Google (spam policies, checked 2026-11-10) allows third-party content in general and names forums and user-generated content as fine. It is spam only when content sits on a host "mainly because of that host site's already-established ranking signals".
 - 1. "Write next year's page now (best X tools 2027)": no Google source supports it. A 2027 title in November 2026 states facts that don't exist yet. Honest version: refresh the year once the facts are re-checked.
 - 2. Zenodo: real archive, DOI per record. Fine for a genuine dataset. Not a link channel: Zenodo is for research outputs.

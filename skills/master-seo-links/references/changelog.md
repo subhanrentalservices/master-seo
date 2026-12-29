@@ -1,4 +1,4 @@
-# Changelog: master-seo-links upgrade (REQ-044, 2026-10-26)
+# Changelog: master-seo-links upgrade (2026-10-26)
 
 ## 2026-11-23: launch directories, swaps, send log
 
@@ -79,13 +79,13 @@ Other files: `google.md` section 9 gained a second-pass block; `claims.md` gaine
 
 Note for the SEO Auditor (not changed here, read-only): its `temporary_redirect` check says temporary redirects "may not pass signals to the target"; Google's videos say no redirect type loses PageRank, and the real difference is which URL Google keeps showing.
 
-## 2026-11-04: owner video batch 37 (REQ-086)
+## 2026-11-04: owner video batch 37
 - SKILL.md Step 6 link gap: competitors = the 3-5 the results and AI show; all-competitor sites first; listing / earn / spam buckets with named spam patterns; no link exchanges or payment (Google spam policies quote); no resold tool logins; profile-link lists rejected; local unlinked mentions = fix listing details. Built into the SEO Auditor as the Competitors link-gap card (public commit "Link gap: sites that link to 2+ competitors but not to you").
 
-## 2026-11-10: owner reel "parasite SEO" (REQ-122)
+## 2026-11-10: owner reel "parasite SEO"
 - Section 5 avoid table: new row for the five-step "parasite SEO" reel. Rejected: next-year titles before the facts exist, and a Gamma deck per search. Kept: owned-platform answer-first articles, disclosed Reddit replies and genuine Zenodo datasets. Google spam-policy wording quoted (checked 2026-11-10).
 - SEO Auditor: new notice `title_year_ending` (Nov-Dec: a title or H1 naming the current year, so it is re-checked before 1 January; public commit 77a551d).
 - claims.md: the reel's five claims with verdicts.
 
-## 2026-11-11: owner videos (REQ-127)
+## 2026-11-11: owner videos
 - Owner videos 2026-11-11 ("How to Never Fail in SEO" youtu.be/kKPez3ASelk; "Instant Google Ranking Process" youtu.be/AKGWhzYtSng): claims and verdicts added (references/claims.md). New SEO Auditor command `keyword-fit` (keyword placement per page and the untapped-keyword SERP test; crawler keeps the opening paragraph and image alts).

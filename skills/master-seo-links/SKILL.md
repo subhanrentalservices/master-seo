@@ -118,6 +118,7 @@ Follow `references/digital-pr.md`: owned press page first; inbound press request
 - Output: per-tactic conversion table, per-page results, next batch plan.
 
 ### Step 11. Monitor and keep the profile clean
+- **Spam links nobody on the team built (2026-12-23):** they sit on other people's sites and can't be deleted from yours. Google's help page says to disavow only with a considerable number of spammy links *and* a manual action, or one that is likely. Check Manual actions; if it's clean, leave them. Before saying "the site is clean", search the live pages and the code for the domains, since people sometimes mean links on their own pages.
 - Weekly: new and lost referring domains (verify before reporting); ask strong sites with brief mentions for a fuller mention.
 - Monthly profile audit with `references/profile-audit.md`: label every metric with its source and confidence; give a health score only when 4 of 7 factors have data, else "INSUFFICIENT DATA (x/7)".
 - Anchors: mostly brand, naked URL and titles is healthy. Review prompts (heuristics, not Google numbers): any single exact-match commercial anchor above ~20%, exact match above ~15% of the whole profile.
@@ -208,6 +209,8 @@ Follow `references/digital-pr.md`: owned press page first; inbound press request
 
 ### Launch directories and swaps (2026-11-23)
 - Check the link yourself before submitting: open two or three product pages on the directory, find the product's own "Visit" link (it usually carries `?ref=<directory>` or `utm_source`) and read its `rel`. Directories' own "dofollow" claims and listicles are often wrong or paywalled.
+- A listing counts only when the link is followed **and** the page it sits on can be indexed: read `rel` on the product's own link, then the robots meta and the `X-Robots-Tag` header. Many listing pages are noindex until launch day, so check that day and a month later.
+- Choose the target page before submitting, because some directories lock the website address. A badge on every page is a site-wide followed link given in return: keep badges off, or on one page. Links that were paid for should carry `rel="sponsored"` or nofollow (Google's spam policies).
 - Verified dofollow on product pages on 2026-11-23: Fazier, Uneed (keeps the link only with enough upvotes, per reports), LaunchIgniter, makers.page, StartupBase (mostly), LaunchVault, LaunchScaler (followed link from launch day once its badge is on the site; free launch needs the badge within 3 days). Mixed: DiscoverLaunches. Nofollow: DevHunt, Product Hunt, TinyLaunch, AlternativeTo. JavaScript-rendered, check in a browser: BetaList, Peerlist, Shipstry, LetsLaunch.
 - A badge-for-link listing is a reciprocal link: fine in small numbers when the owner agrees. Put the badge in the footer as a lazy image with no script.
 - Link swaps (owner allowed 2026-11-23 after hearing that Google lists excessive link exchanges as a link scheme): only a few, only on-topic sites, only pages whose outbound links are already dofollow, and our side goes into a post where their page helps the reader. Never a partner or links page. Reject programmatic tool farms and sites whose outbound links are mostly nofollow/sponsored.
